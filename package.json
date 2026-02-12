@@ -1,0 +1,28 @@
+{
+  "name": "sort89",
+  "displayName": "C89 Declaration Sorter",
+  "description": "Sorting C variable declarations in oder of appearance in the function",
+  "version": "0.0.1",
+  "publisher": "kyrylo-sovailo",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onCommand:sort89.sort",
+    "onCommand:sort89.sort_merge"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "sort89.sort",
+        "title": "Sort C89 variable declarations"
+      },
+      {
+        "command": "sort89.sort_merge",
+        "title": "Sort C89 variable declarations (merging)"
+      }
+    ]
+  }
+}
+
